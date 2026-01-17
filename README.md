@@ -1,36 +1,54 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Architect Agent Landing Page
+
+A modern, animated landing page for Architect Agent - the AI coding agent built for developers.
+
+## Features
+
+- Beautiful dark theme with violet/purple accents
+- Animated hero section with geometric logo
+- Bento grid layout showcasing features
+- Sticky scroll section for modes (Plan/Build/Undo)
+- Animated ticker of 75+ AI providers
+- Download buttons for macOS (ARM64/Intel) and Windows
+- Fully responsive design
+- Optimized for Vercel deployment
+
+## Tech Stack
+
+- **Next.js 14** - React framework with App Router
+- **TypeScript** - Type-safe development
+- **Tailwind CSS** - Utility-first styling
+- **Framer Motion** - Smooth animations
+- **Lucide React** - Beautiful icons
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build for production
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Deployment
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+This project is configured for Vercel deployment. Simply push to your repository and connect it to Vercel.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+# Deploy with Vercel CLI
+vercel
+```
 
-## Learn More
+## Download Links
 
-To learn more about Next.js, take a look at the following resources:
+- **macOS (Apple Silicon)**: M1, M2, M3 Macs
+- **macOS (Intel)**: Intel-based Macs  
+- **Windows**: x64 installer (.exe/.msi)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## License
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
